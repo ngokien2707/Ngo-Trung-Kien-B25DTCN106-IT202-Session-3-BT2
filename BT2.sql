@@ -1,0 +1,4 @@
+INSERT INTO SHIPPERS(ShipperName,Phone)
+VALUES ('Giao Hàng Nhanh','0901234567');
+INSERT INTO SHIPPERS 
+VALUE ('Viettel Post','0823456789');
